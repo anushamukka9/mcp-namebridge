@@ -1,0 +1,4 @@
+{
+  "docs": {"tools": [{"name":"search","description":"Find a document","inputSchema":{"type":"object","properties":{"q":{"type":"string"}},"required":["q"]}}]},
+  "tickets": {"tools": [{"name":"search","inputSchema":{"type":"object"}},{"name":"issue.open","inputSchema":{"type":"object"}},{"name":"help","inputSchema":{"type":"object"}}]}
+}
